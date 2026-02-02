@@ -1,0 +1,114 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.rouge {
+  background-color: red;
+}
+
+.bulle-icone-bordure {
+  background-color: #A50253;
+}
+
+.hover:hover {
+  color: rgb(239, 131, 225);
+}
+
+.hover {
+  text-decoration: none;
+  color: black;
+}
+
+.titre-page {
+  width: 49.75rem;
+  height: 9.188rem;
+
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.video-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.video-title {
+  margin-bottom: 0.625rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.footer {
+  display: flex;
+  width: 80rem;
+  height: 4.90625rem;
+  padding-top: 8.94375rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.taille-image {
+  width: 12.540625rem;
+  height: 4.174375rem;
+}
+
+
+.footer {
+  display: flex;
+  width: 80rem;
+  height: 4.90625rem;
+  padding-top: 8.94375rem;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 7.46875rem;
+}
+
+.conteneurtexte2 {
+  display: flex;
+  width: 37.5rem;
+  height: 4.90625rem;
+  padding-left: 1.09375rem;
+  align-items: center;
+  flex-direction: column;
+  text-align: left;
+  font: normal normal normal 1.25rem/1.6875rem Open Sans;
+  letter-spacing: 0rem;
+  color: #707070;
+  opacity: 1;
+}
+
+.barre {
+  border: 0.0625rem solid #707070;
+  opacity: 1;
+  width: 0rem;
+  height: 4.875rem;
+  margin-left: 1.09375rem;
+}
+
+.conteneurlien {
+  height: 1.6875rem;
+  width: 35rem;
+}
+
+.remonter {
+  text-decoration: none;
+  font: normal normal normal 1.25rem/1.6875rem Open Sans;
+  letter-spacing: 0rem;
+  color: #707070;
+  opacity: 1;
+}
+
+.remonter a:hover {
+  text-decoration: none;
+  color: #000000;
+  font: normal normal normal 1.5rem/2.0625rem Open Sans;
+}
+
+.textegris {
+  color: #707070;
+}

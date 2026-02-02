@@ -1,0 +1,87 @@
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+label,
+input {
+  margin-bottom: 0.625rem;
+}
+
+label {
+  padding-right: 0.625rem;
+}
+
+.liste-articles {
+  height: 45rem;
+  width: 51rem;
+}
+
+
+.liste-articles img {
+  margin-bottom: 2.125rem;
+  width: 50rem;
+  height: 27.8125rem;
+  background: transparent url('ressources/images/fond.png') 0% 0% no-repeat padding-box;
+  opacity: 1;
+}
+
+.liste-articles h2 {
+  margin-left: 3.375rem;
+  margin-right: 9.5rem;
+  margin-bottom: 0.9375rem;
+  color: var(--unnamed-color-000000);
+  text-align: left;
+  font: normal normal 600 2.25rem/3.0625rem Open Sans;
+  letter-spacing: 0rem;
+  color: #000000;
+  opacity: 1;
+}
+
+.liste-articles p {
+  color: var(--unnamed-color-000000);
+  text-align: left;
+  font: normal normal normal 1rem/1.375rem Open Sans;
+  letter-spacing: 0rem;
+  color: #000000;
+  opacity: 1;
+
+  top: 76.375rem;
+  left: 23.75rem;
+  width: 40.125rem;
+  height: 6.875rem;
+  margin-left: 3.5625rem;
+  margin-right: 6.3125rem;
+  margin-bottom: 4.8125rem;
+
+}
+
+.article {
+  margin-bottom: 4.8125rem;
+  gap: 2.375rem;
+  display: block;
+  flex-direction: column;
+
+
+  background: #FFFFFF 0% 0% no-repeat padding-box;
+  box-shadow: 0rem 0.1875rem 0.375rem #00000029;
+  opacity: 1;
+
+  top: 42.4375rem;
+  left: 20.1875rem;
+  width: 50rem;
+  height: 43.625rem;
+
+
+}
+
+
+
+.Gras {
+  font-weight: bold;
+}

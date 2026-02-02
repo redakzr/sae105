@@ -1,0 +1,43 @@
+.message-success {
+    top: 0.9375rem;
+    left: 1rem;
+    width: 118.125rem;
+    height: 4.4375rem;
+    background: #D4EDDA 0% 0% no-repeat padding-box;
+    border: 0.0625rem solid #C3E6CB;
+    border-radius: 0.3125rem;
+    opacity: 1;
+    top: 2.3125rem;
+    left: 28.25rem;
+    width: 63.575rem;
+    height: 1.6875rem;
+    text-align: center;
+    font: normal normal normal 1.25rem/1.6875rem Open Sans;
+    letter-spacing: 0rem;
+    color: #155724;
+    opacity: 1;
+    position: fixed;
+    top: 0;
+}
+
+.message-err {
+    top: 8.0625rem;
+    left: 28.25rem;
+    width: 63.575rem;
+    height: 1.6875rem;
+    text-align: center;
+    font: normal normal normal 1.25rem/1.6875rem Open Sans;
+    letter-spacing: 0rem;
+    color: #721C24;
+    opacity: 1;
+    top: 6.6875rem;
+    left: 0.9375rem;
+    width: 118.125rem;
+    height: 4.4375rem;
+    background: #F8D7DA 0% 0% no-repeat padding-box;
+    border: 0.0625rem solid #F5C6CB;
+    border-radius: 0.3125rem;
+    opacity: 1;
+    position: fixed;
+    top: 0;
+}

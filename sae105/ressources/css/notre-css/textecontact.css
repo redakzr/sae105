@@ -1,0 +1,225 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.bulle {
+  position: relative;
+  margin-bottom: 6.25rem;
+}
+
+.bulle .titre {
+  font-family: "Times New Roman", Times, serif;
+  text-align: end;
+  width: 50.78125%;
+  font-weight: bold;
+}
+
+.bulle .txt-grand {
+  font-size: 4.375rem;
+  color: black;
+}
+
+.bulle .txt-grand span,
+.bulle .txt-petit span {
+  display: inline-block;
+  background-color: white;
+  padding: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.bulle .txt-petit {
+  color: black;
+  font-size: 3.125rem;
+}
+
+.bulle-icone.jaune {
+  background-color: #FFE700;
+}
+
+.bulle-icone {
+  position: absolute;
+  top: -2.875rem;
+  right: 6.25rem;
+  z-index: -1;
+  width: 39.625rem;
+  height: 31.25rem;
+  transition: transform 0.3s;
+  mask: url("../../images/bulle.svg") no-repeat center / contain;
+  -webkit-mask: url("../../images/bulle.svg") no-repeat center / contain;
+}
+
+.bulle-icone-bordure {
+  position: absolute;
+  top: -3.75rem;
+  right: 3.875rem;
+  z-index: -1;
+  width: 39.625rem;
+  height: 31.875rem;
+  transition: transform 0.3s;
+  mask: url("../../images/bulle-bordure.svg") no-repeat center / contain;
+  -webkit-mask: url("../../images/bulle-bordure.svg") no-repeat center / contain;
+  mix-blend-mode: normal;
+}
+
+.bulle-icone-bordure.jaune {
+  background-color: #EE8F00;
+}
+
+.bulle:hover .bulle-icone-bordure {
+  transform: translate(-1.875rem, 0.25rem);
+}
+
+.bulle:hover .bulle-icone {
+  transform: translate(1.375rem, 0.375rem);
+}
+
+
+
+.gras {
+  font-weight: bold;
+}
+
+.error {
+  color: #FF0000;
+  font-size: 1rem;
+}
+
+.conteneurtitre {
+  height: 6.125rem;
+  width: 59.4375rem;
+  margin-bottom: 0.9375rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.conteneurtitre2 {
+  margin-top: 4.9375rem;
+}
+
+.conteneurtexte {
+  margin-bottom: 2.5625rem;
+}
+
+.conteneurlabel {
+  width: 40.3125rem;
+  height: 2.0625rem;
+  margin-bottom: 0.1875rem;
+  margin-top: 0.1875rem;
+}
+
+.conteneurform {
+  height: 70.75rem;
+  width: 54.8125rem;
+  display: flex;
+}
+
+.conteneurmessage {
+  height: 22.25rem;
+  width: 54.8125rem;
+}
+
+.textarea {
+  height: 22.25rem;
+  width: 54.8125rem;
+  margin-bottom: 2.75rem;
+}
+
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  width: 55rem;
+  padding-bottom: 0.3rem;
+  font-size: 1.25rem;
+
+}
+
+.principale {
+
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.box {
+  width: 54.8125rem;
+  height: 5.3125rem;
+  margin-top: 4rem;
+  margin-bottom: 4.25rem;
+  display: flex;
+  background: #1453FF;
+  color: white;
+  font-size: 2.25rem;
+  font-weight: bold;
+  justify-content: center;
+  align-items: center;
+  border: 0.0625rem solid #707070;
+  border-radius: 0.3125rem;
+
+}
+
+.prenom {
+  height: 4.3125rem;
+  width: 54.8125rem;
+  margin-bottom: 2.1875rem;
+}
+
+.footer {
+  display: flex;
+  width: 120rem;
+  height: 4.90625rem;
+  padding-top: 8.94375rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.conteneurtexte2 {
+  display: flex;
+  width: 37.5rem;
+  height: 4.90625rem;
+  padding-left: 1.09375rem;
+  align-items: center;
+  flex-direction: column;
+}
+
+.conteneurlien {
+  height: 1.6875rem;
+  width: 35rem;
+}
+
+.textegris {
+  color: #707070;
+}
+
+.conteneurtexte p {
+  color: var(--unnamed-color-000000);
+  text-align: left;
+  font: normal normal normal 1.25rem/1.6875rem Open Sans;
+  letter-spacing: 0rem;
+  color: #000000;
+  opacity: 1;
+}
+
+.conteneurtitre h2 {
+  color: var(--unnamed-color-000000);
+  text-align: left;
+  font: normal normal bold 2.25rem/3.0625rem Open Sans;
+  letter-spacing: 0rem;
+  color: #000000;
+  opacity: 1;
+}
+
+.paragraphe {
+  color: var(--unnamed-color-000000);
+
+  text-align: left;
+
+  font: normal normal normal 1.25rem/1.6875rem Open Sans;
+
+  letter-spacing: 0rem;
+
+  color: #000000;
+
+  opacity: 1;
+
+}

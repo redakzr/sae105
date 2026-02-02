@@ -1,0 +1,113 @@
+  .taille-image {
+      width: 12.540625rem;
+      height: 4.174375rem;
+  }
+
+
+  .footer-contact {
+      display: flex;
+      padding-top: 8.94375rem;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 7.46875rem;
+
+      /* Layout Properties */
+
+
+      /* UI Properties */
+      opacity: 1;
+  }
+
+  .conteneurtexte2 {
+      display: flex;
+      width: 37.5rem;
+      height: 4.90625rem;
+      padding-left: 1.09375rem;
+      align-items: center;
+      flex-direction: column;
+      text-align: left;
+      font: normal normal normal 1.25rem/1.6875rem Open Sans;
+      letter-spacing: 0rem;
+      color: #707070;
+      opacity: 1;
+  }
+
+  .barre {
+      border: 0.0625rem solid #707070;
+      opacity: 1;
+      width: 0rem;
+      height: 4.875rem;
+      margin-left: 1.09375rem;
+  }
+
+  .conteneurlien {
+      height: 1.6875rem;
+      width: 35rem;
+  }
+
+  .remonter {
+      text-decoration: none;
+      font: normal normal normal 1.25rem/1.6875rem Open Sans;
+      letter-spacing: 0rem;
+      color: #707070;
+      opacity: 1;
+  }
+
+  .remonter a:hover {
+      text-decoration: none;
+      color: #000000;
+      font: normal normal normal 1.5rem/2.0625rem Open Sans;
+  }
+
+  .textegris {
+      color: #707070;
+  }
+
+  .remonter {
+      text-decoration: none;
+      font: normal normal normal 1.25rem/1.6875rem Open Sans;
+      letter-spacing: 0rem;
+      color: #707070;
+      opacity: 1;
+  }
+
+  .remonter a:hover {
+      text-decoration: none;
+      color: #000000;
+      font: normal normal normal 1.5rem/2.0625rem Open Sans;
+  }
+
+  .textegris {
+      color: #707070;
+  }
+
+  .barre {
+      border: 0.0625rem solid #707070;
+      opacity: 1;
+      width: 0rem;
+      height: 4.875rem;
+      margin-left: 1.09375rem;
+  }
+
+  .p {
+      color: var(--unnamed-color-000000);
+
+      text-align: left;
+
+      font: normal normal normal 1.25rem/1.6875rem Open Sans;
+
+      letter-spacing: 0rem;
+
+      color: #000000;
+
+      opacity: 1;
+  }
+
+  .hover:hover {
+      color: #EF509F;
+  }
+
+  a {
+      text-decoration: none;
+      color: black;
+  }

@@ -1,0 +1,59 @@
+.footer {
+  display: flex;
+
+  padding-top: 8.94375rem;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 119.5px;
+}
+
+.taille-image {
+  width: 12.540625rem;
+  height: 4.174375rem;
+}
+
+
+.conteneurtexte2 {
+  display: flex;
+  width: 37.5rem;
+  height: 4.90625rem;
+  padding-left: 1.09375rem;
+  align-items: center;
+  flex-direction: column;
+  text-align: left;
+  font: normal normal normal 20px/27px Open Sans;
+  letter-spacing: 0px;
+  color: #707070;
+  opacity: 1;
+}
+
+.barre {
+  border: 1px solid #707070;
+  opacity: 1;
+  width: 0px;
+  height: 78px;
+  margin-left: 17.5px;
+}
+
+.conteneurlien {
+  height: 1.6875rem;
+  width: 35rem;
+}
+
+.remonter {
+  text-decoration: none;
+  font: normal normal normal 20px/27px Open Sans;
+  letter-spacing: 0px;
+  color: #707070;
+  opacity: 1;
+}
+
+.remonter a:hover {
+  text-decoration: none;
+  color: #000000;
+  font: normal normal normal 24px/33px Open Sans;
+}
+
+.textegris {
+  color: #707070;
+}
